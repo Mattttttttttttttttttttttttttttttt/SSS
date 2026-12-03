@@ -41,6 +41,7 @@ function splitFile(file, errors) {
       const text = cleanHeading(m[1]);
       if (STOP_HEADINGS.includes(text.toLowerCase())) break;
       const head = parseHeading(text, file, errors);
+      if (!text) errors.push(`	^ the above heading comes after "${current.title}"`)
       current = head && { ...head, file, lines: [] };
       if (current) stories.push(current);
     } else if (current) {
