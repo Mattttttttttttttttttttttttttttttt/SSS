@@ -337,9 +337,10 @@ button { font: inherit; color: inherit; }
   box-shadow: var(--shadow);
 }
 .home-photo-frame img { display: block; width: 100%; height: auto; }
+.home-photo-frame iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
 .story-body p.home-caption {
   margin-top: 1.2em;
-  color: var(--text-muted);
+  color: var(--text);
   font-size: 0.9em;
   font-style: italic;
   text-align: center;

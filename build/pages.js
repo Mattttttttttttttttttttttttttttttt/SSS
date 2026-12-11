@@ -27,10 +27,11 @@ export const pathsFor = (depth) => ({
 
 const storyHref = (base, s) => `${base}s/${s.slug}/`;
 const storyUrl = (s) => `${SITE.url}s/${s.slug}/`;
+const TOURIST = { title: 'Final Project', iso: '2026-11-24', slug: 'tourist' };
 
 function renderSidebar(stories, current, base) {
   const groups = [];
-  for (const s of stories) {
+  for (const s of [...stories, TOURIST].sort((a, b) => b.iso.localeCompare(a.iso))) {
     const key = s.iso.slice(0, 7);
     if (groups.at(-1)?.key !== key) groups.push({ key, label: monthLabel(s.iso), items: [] });
     groups.at(-1).items.push(s);
@@ -80,12 +81,22 @@ export function renderPage(story, all, depth) {
     .map((s) => `<link rel="prefetch" href="${storyHref(base, s)}">`).join('\n  ');
   const description = story.excerpt || SITE.subtitle;
   const title = `${story.title} · ${SITE.shortTitle}`;
+  const content = `
+      <header class="story-head">
+        <time class="story-date" datetime="${story.iso}">${formatLong(story.iso)}</time>
+        <h1 class="story-title">${esc(story.title)}</h1>
+        <p class="story-meta">${story.words.toLocaleString('en-US')} words · ${story.minutes} min read</p>
+      </header>
+      <div class="story-body">
+${story.html}
+      </div>`;
 
   return fill(TEMPLATE, {
     lang: SITE.lang,
     pageTitle: esc(title),
     description: esc(description),
     canonical: storyUrl(story),
+    ogType: 'article',
     published: story.iso,
     ogImage: SITE.ogImage,
     siteName: esc(SITE.shortTitle),
@@ -93,11 +104,8 @@ export function renderPage(story, all, depth) {
     parent,
     prefetch,
     sidebar: renderSidebar(all, story, base),
-    iso: story.iso,
-    dateLong: formatLong(story.iso),
-    title: esc(story.title),
-    meta: `${story.words.toLocaleString('en-US')} words · ${story.minutes} min read`,
-    body: story.html,
+    storyClass: '',
+    content,
     pager: renderPager(story, base),
   });
 }
