@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strangers · SSS</title>
+  <meta name="description"
+    content="San Francisco nights are perfect. It wasn’t and never would be too cold for a stroll from the Giants stadium back to the Caltrain station, and I…">
+  <link rel="canonical" href="https://matt-meow.web.app/sss/s/strangers/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SSS">
+  <meta property="og:title" content="Strangers · SSS">
+  <meta property="og:description"
+    content="San Francisco nights are perfect. It wasn’t and never would be too cold for a stroll from the Giants stadium back to the Caltrain station, and I…">
+  <meta property="og:url" content="https://matt-meow.web.app/sss/s/strangers/">
+  <meta property="og:image" content="https://matt-meow.web.app/icons/icon-512.png">
+  <meta property="article:published_time" content="2026-10-21">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#131315">
+  <link rel="icon" type="image/svg+xml" href="../../icons/logo.svg">
+  <link rel="prefetch" href="../../s/to-whom-it-may-concern/">
+  <link rel="prefetch" href="../../s/decade-of-forever/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Spectral:ital,wght@0,400;0,600;1,400;1,600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>
+    // Apply the saved sidebar state before first paint (mirrors js/sidebar.js).
+    (function () {
+      var s = matchMedia('(min-width: 900px)').matches ? 'open' : 'closed';
+      try { if (s === 'open' && localStorage.getItem('sss-sidebar') === 'closed') s = 'closed'; } catch (e) { }
+      document.documentElement.dataset.sidebar = s;
+      var t = 'dark';
+      try { if (localStorage.getItem('sss-theme') === 'light') t = 'light'; } catch (e) { }
+      document.documentElement.dataset.theme = t;
+      if (t === 'light') document.querySelector('meta[name="theme-color"]').content = '#faf8f3';
+    })();
+  </script>
+  <script type="module" src="../../js/main.js"></script>
+</head>
+
+<body>
+  <script src="../../../topbar.js" data-home="../../../"></script>
+  <template id="topbar-extras">
+    <a class="nav-site" href="../../"><img src="../../icons/logo.svg" alt=""><span>SSS</span></a>
+    <button class="nav-theme" type="button" data-theme-toggle aria-label="Dark mode" title="Dark mode"><svg
+        viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M20.9955 11.7115L22.2448 11.6721C22.2326 11.2847 22.0414 10.9249 21.7272 10.698C21.413 10.4711 21.0113 10.4029 20.6397 10.5132L20.9955 11.7115ZM12.2885 3.00454L13.4868 3.36028C13.5971 2.98873 13.5289 2.58703 13.302 2.2728C13.0751 1.95857 12.7153 1.76736 12.3279 1.75516L12.2885 3.00454ZM20.6397 10.5132C20.1216 10.667 19.5716 10.75 19 10.75V13.25C19.815 13.25 20.6046 13.1314 21.3512 12.9098L20.6397 10.5132ZM19 10.75C15.8244 10.75 13.25 8.17564 13.25 5H10.75C10.75 9.55635 14.4437 13.25 19 13.25V10.75ZM13.25 5C13.25 4.42841 13.333 3.87841 13.4868 3.36028L11.0902 2.64879C10.8686 3.39542 10.75 4.18496 10.75 5H13.25ZM12 4.25C12.0834 4.25 12.1665 4.25131 12.2492 4.25392L12.3279 1.75516C12.219 1.75173 12.1097 1.75 12 1.75V4.25ZM4.25 12C4.25 7.71979 7.71979 4.25 12 4.25V1.75C6.33908 1.75 1.75 6.33908 1.75 12H4.25ZM12 19.75C7.71979 19.75 4.25 16.2802 4.25 12H1.75C1.75 17.6609 6.33908 22.25 12 22.25V19.75ZM19.75 12C19.75 16.2802 16.2802 19.75 12 19.75V22.25C17.6609 22.25 22.25 17.6609 22.25 12H19.75ZM19.7461 11.7508C19.7487 11.8335 19.75 11.9166 19.75 12H22.25C22.25 11.8903 22.2483 11.781 22.2448 11.6721L19.7461 11.7508Z"
+          fill="currentColor" />
+      </svg></button>
+  </template>
+  <script>
+    // Add the site logo + title and the theme button to the shared topbar.
+    (function () {
+      var inner = document.querySelector('#nav .nav-inner');
+      var extras = document.getElementById('topbar-extras');
+      if (!inner || !extras) return;
+      var site = extras.content.querySelector('.nav-site');
+      var theme = extras.content.querySelector('.nav-theme');
+      theme.setAttribute('aria-pressed', String(document.documentElement.dataset.theme !== 'light'));
+      inner.insertBefore(site, inner.children[1]);
+      inner.insertBefore(theme, inner.querySelector('.nav-about'));
+    })();
+  </script>
+
+  <button class="sb-btn sb-btn--open" type="button" data-sidebar-toggle aria-controls="sidebar"
+    aria-label="Show all stories"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+      stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="3.5" y="4.5" width="17" height="15" rx="2.5" />
+      <path d="M9.5 4.5v15" />
+    </svg></button>
+  <div class="sb-backdrop" data-sidebar-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="All stories">
+    <div class="sb-head">
+      <a class="sb-brand" href="../../"><span class="sb-brand-title">Cosmic Dusts</span><span
+          class="sb-brand-sub">selected short stories</span></a>
+      <button class="sb-btn" type="button" data-sidebar-toggle aria-controls="sidebar"
+        aria-label="Hide all stories"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+          stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3.5" y="4.5" width="17" height="15" rx="2.5" />
+          <path d="M9.5 4.5v15" />
+        </svg></button>
+    </div>
+    <nav class="sb-scroll" aria-label="Stories">
+      <section class="sb-group">
+        <h2 class="sb-group-label">November 2026</h2>
+        <ul class="sb-items">
+          <li><a class="sb-link" href="../../s/decade-of-forever/"><span class="sb-link-title">Decade of
+                Forever</span><time class="sb-link-date" datetime="2026-11-21">Nov 21</time></a></li>
+        </ul>
+      </section>
+      <section class="sb-group">
+        <h2 class="sb-group-label">October 2026</h2>
+        <ul class="sb-items">
+          <li><a class="sb-link is-current" href="../../s/strangers/" aria-current="page"><span
+                class="sb-link-title">Strangers</span><time class="sb-link-date" datetime="2026-10-21">Oct 21</time></a>
+          </li>
+        </ul>
+      </section>
+      <section class="sb-group">
+        <h2 class="sb-group-label">September 2026</h2>
+        <ul class="sb-items">
+          <li><a class="sb-link" href="../../s/to-whom-it-may-concern/"><span class="sb-link-title">To Whom It May
+                Concern</span><time class="sb-link-date" datetime="2026-09-16">Sep 16</time></a></li>
+        </ul>
+      </section>
+    </nav>
+  </aside>
+
+  <main class="reader">
+    <article class="story">
+      <header class="story-head">
+        <time class="story-date" datetime="2026-10-21">October 21, 2026</time>
+        <h1 class="story-title">Strangers</h1>
+        <p class="story-meta">1,482 words · 7 min read</p>
+      </header>
+      <div class="story-body">
+        <p>San Francisco nights are perfect. It wasn’t and never would be too cold for a stroll from the Giants stadium
+          back to the Caltrain station, and I absent-mindedly sauntered through the October streets in perfectly
+          comfortable silence with my friend Luis, while the tunes of “Take Me Out to the Ball Game” still rang in my
+          ears.</p>
+        <p>It was way past ten o’clock when, pinching my nose to the acrid smell of marijuana, I finally greeted the San
+          Francisco Caltrain station. The number of people boarding the last train had at first surprised me, but after
+          a while you get used to the incessant stream of people flowing into the ticket gates. Under the dimly lit
+          station platform, this stream would soon disperse and go back to a thousand different lives across the Bay
+          Area. I’m just one of them.</p>
+        <p>It was not long after Luis and I started examining Jung Hoo Lee’s poor performance against Shane Drohan, I
+          think, that I received a light tap on the shoulder.</p>
+        <p>The stranger behind me was half a head taller than me, and the somber, yellowish lamp above him cast deep
+          shadows on everything except for his glasses, which had a golden frame. He was virtually shuddering in a thin
+          coat, but as I turned around, he smiled a warm smile that quickly faded into the wind. He seemed to be
+          expecting something, something I distinctly failed to give him as I stared at him in a mixture of confusion
+          and annoyance.</p>
+        <p>“Hey,” was his first word, after a silence so long that it felt like the world had stopped, waiting for him
+          to speak. Seeing no reaction from me, he tried smiling again, but it didn’t reach his eyes, “I’m Henri. I
+          thought you’d remember me. Ah, we were friends at Blossom Hill Elementary?”</p>
+        <p>The disappointment in his voice was quite irritating, but the mention of my elementary school’s name gave me
+          pause. Henri? Henri Poisson? The boy that was always talking to me about niche facts about different kinds of
+          airplanes and annoying me out of my skin with them? I inspected the man in front of me. Needless to say,
+          everything about him had changed, maybe except for those glasses he treasured, still with golden frames. I
+          have more than a bit of trouble reconciling this person, looming over me, with the childish Henri that lives
+          in my head.</p>
+        <p>I must have made a face, because he grinned, and in that broad grin I saw traces of the boy, who always
+          beamed so brightly when he talked about those useless plane facts.</p>
+        <p>“I—” I paused. “Good to see you again! I, I do remember you, just—you look really different.”</p>
+        <p>He smiled fondly, “You too. Forgive me for eavesdropping, but you—I recognized you by your voice, the thing
+          you do when you get analytical about baseball. And, yeah, sorry.”</p>
+        <p>I had forgotten Luis was standing awkwardly by my side the whole time, but at this point he took a step
+          forward and extended a hand, a stupid smirk on his face. “Luis. We were just watching the Giants Brewers game.
+          Were you there too?” I made a why-are-you-grinning-so-much eye contact with him, which only made him smirk
+          harder.</p>
+        <p>“Ah, no. As a matter of fact, actually—I actually have to fly out tonight. My aunt passed on Monday, and she
+          named me in her will… so I must settle some paperwork in Dijon. Oh, uh, French countryside. I just saw my
+          sister off.” He smiled sadly but made himself meet my eyes again. “There’s a very high chance that I’ll move
+          to France, but I was here for the past few years. What about you? I didn’t know you were in the area.”</p>
+        <p>“My condolences… But wait, you said you live in SF?” I gestured wildly to the city outside this station,
+          incredulous. “I thought… I thought you went to France after Blossom Hill! Did you not?”</p>
+        <p>“That I did. But a few years ago, I was given an opportunity to work here, so I moved back here immediately.
+          California still has a particular attraction to me. Especially here, I guess. San Francisco nights are
+          perfect.”</p>
+        <p>“I know right! The only thing that could top them, I guess, are those evenings where I played soccer at
+          Rinconada with all of my friends until the sun went down. All we could see was blurry blobs moving around in
+          the darkness, but what fun we had!”</p>
+        <p>“That was quite fun. I missed playing soccer with you.”</p>
+        <p>A pause.</p>
+        <p>I started uncertainly, “So. Um, we’ve got to catch this train, but do you want to exchange numbers? It was
+          fun talking to you, maybe we could catch up sometime?”</p>
+        <p>“Oh,” Henri’s eyes widened for a brief second, then he almost sighed and laughed at the same time. “I mean, I
+          don’t think that would be of any use. I simply wasn’t quite part of your life in Blossom Hill, I suppose. You
+          lost my phone number; you didn’t even remember that I was one of the people who played with you at Rinconada.
+          But that’s all right, it’s been some two decades. I understand.”</p>
+        <p>He took a deep breath.</p>
+        <p>“Because you, perhaps, will never see me again, please allow me to tell you the truth. For all five years of
+          Blossom Hill, I had a crush on you, like a foolish, <em>childish</em> boy. I knew you thought I was a tagalong
+          for bugging you about airplanes so much, and I know, even at this moment, you think that I was quite a bit
+          silly. But truly, all I wanted was your attention, even for one brief second. Alas, it seems I never got it.
+          You were never going to remember me.</p>
+        <p>“But as I said, I understand. When I tapped on your shoulder just now, I saw the image of a <em>stranger</em>
+          through your eyes. I shouldn’t have expected anything different. But I still do. I still do.”</p>
+        <p>Henri inhaled sharply through his nose again, and for a moment, he looked off into the darkness, where the
+          train was headed. His eyes glistened briefly in the light. I really wish I said something to fill the silence.
+          Maybe I could’ve stopped this feeling akin to guilt that I felt when I saw the tears in his eyes. Instead, the
+          silence stretched impossibly long, yet it went by too fast for me to compose a single word.</p>
+        <p>“Well, I’m terribly sorry to make your evening so sour, but fate crossed our paths, and now they are about to
+          diverge forever. So I simply wanted you to understand. How did I expect you to react to this information? I do
+          not know; I’m still quite foolish. Perhaps, I would rather you just walk away and board your train, without a
+          single word. Whatever you do, though, I understand. It’s perfectly reasonable that you forgot about me. It
+          would be better if we were strangers.”</p>
+        <p>It wasn’t until Henri had fallen into a deep silence that I realized that Luis had poked me when Henri was
+          speaking. “TRAIN,” he mouthed at me, and tilted his head towards the icy shell of the portal, ready to take me
+          back to Blossom Hill, back to the life I’ve always lived. Through the window, I saw an older man with a beard,
+          a woman following him down the aisle, wearing heavy makeup and sunglasses on her head. To their right, you
+          could see faint reflections of Henri and the station lamp. Henri had his head downcast, long shadows drawn
+          across his face by the lamp. His coat seemed thinner than ever as he suppressed his shivers as hard as he
+          could, but for how tall he was, he appeared fragile.</p>
+        <p>Almost—heartbreaking.</p>
+        <p>Henri met my eyes when I turned back to look at him, but I didn’t have long before I heard a familiar sound.
+          It was beeping, and it was from the train doors. Train. I abruptly broke eye contact, and clumsily dragged a
+          stumbling Luis into the warmth of the train. The door closed behind us, and I felt some vague sense of pain
+          from the cutting of a tie that never existed. White light oozed out overhead and made my world brighter, but I
+          caught sight of Henri, still with a sad smile, still in the dim, yellowish shadow, still with those golden
+          framed glasses. For a moment I wanted to yell through the window that I still remember him, behind the
+          playground slide, telling me that the A380 has two floors.</p>
+        <p>But sensing the crowd of passengers standing behind me, I ultimately didn’t. As the city of San Francisco
+          started retreating, Henri looked up and waved a goodbye, his hand frozen in midair. I opened my mouth and
+          raised my hand to wave back, but he had already looked away, swallowed by the darkness of cold San Francisco
+          nights.</p>
+      </div>
+    </article>
+    <nav class="pager" aria-label="More stories">
+      <a class="pager-link pager-prev" rel="prev" href="../../s/decade-of-forever/"><span class="pager-dir">←
+          newer</span><span class="pager-title">Decade of Forever</span></a>
+      <a class="pager-link pager-next" rel="next" href="../../s/to-whom-it-may-concern/"><span class="pager-dir">older
+          →</span><span class="pager-title">To Whom It May Concern</span></a>
+    </nav>
+  </main>
+</body>
+
+</html>

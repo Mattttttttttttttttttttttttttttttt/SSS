@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Decade of Forever · SSS</title>
+  <meta name="description"
+    content="When you first appeared, our store was as it had always been since I started working here. The glass doors eternally propped open even on winter days, and most…">
+  <link rel="canonical" href="https://matt-meow.web.app/sss/s/decade-of-forever/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SSS">
+  <meta property="og:title" content="Decade of Forever · SSS">
+  <meta property="og:description"
+    content="When you first appeared, our store was as it had always been since I started working here. The glass doors eternally propped open even on winter days, and most…">
+  <meta property="og:url" content="https://matt-meow.web.app/sss/s/decade-of-forever/">
+  <meta property="og:image" content="https://matt-meow.web.app/icons/icon-512.png">
+  <meta property="article:published_time" content="2026-11-21">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#131315">
+  <link rel="icon" type="image/svg+xml" href="../../icons/logo.svg">
+  <link rel="prefetch" href="../../s/strangers/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Spectral:ital,wght@0,400;0,600;1,400;1,600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>
+    // Apply the saved sidebar state before first paint (mirrors js/sidebar.js).
+    (function () {
+      var s = matchMedia('(min-width: 900px)').matches ? 'open' : 'closed';
+      try { if (s === 'open' && localStorage.getItem('sss-sidebar') === 'closed') s = 'closed'; } catch (e) { }
+      document.documentElement.dataset.sidebar = s;
+      var t = 'dark';
+      try { if (localStorage.getItem('sss-theme') === 'light') t = 'light'; } catch (e) { }
+      document.documentElement.dataset.theme = t;
+      if (t === 'light') document.querySelector('meta[name="theme-color"]').content = '#faf8f3';
+    })();
+  </script>
+  <script type="module" src="../../js/main.js"></script>
+</head>
+
+<body>
+  <script src="../../../topbar.js" data-home="../../../"></script>
+  <template id="topbar-extras">
+    <a class="nav-site" href="../../"><img src="../../icons/logo.svg" alt=""><span>SSS</span></a>
+    <button class="nav-theme" type="button" data-theme-toggle aria-label="Dark mode" title="Dark mode"><svg
+        viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M20.9955 11.7115L22.2448 11.6721C22.2326 11.2847 22.0414 10.9249 21.7272 10.698C21.413 10.4711 21.0113 10.4029 20.6397 10.5132L20.9955 11.7115ZM12.2885 3.00454L13.4868 3.36028C13.5971 2.98873 13.5289 2.58703 13.302 2.2728C13.0751 1.95857 12.7153 1.76736 12.3279 1.75516L12.2885 3.00454ZM20.6397 10.5132C20.1216 10.667 19.5716 10.75 19 10.75V13.25C19.815 13.25 20.6046 13.1314 21.3512 12.9098L20.6397 10.5132ZM19 10.75C15.8244 10.75 13.25 8.17564 13.25 5H10.75C10.75 9.55635 14.4437 13.25 19 13.25V10.75ZM13.25 5C13.25 4.42841 13.333 3.87841 13.4868 3.36028L11.0902 2.64879C10.8686 3.39542 10.75 4.18496 10.75 5H13.25ZM12 4.25C12.0834 4.25 12.1665 4.25131 12.2492 4.25392L12.3279 1.75516C12.219 1.75173 12.1097 1.75 12 1.75V4.25ZM4.25 12C4.25 7.71979 7.71979 4.25 12 4.25V1.75C6.33908 1.75 1.75 6.33908 1.75 12H4.25ZM12 19.75C7.71979 19.75 4.25 16.2802 4.25 12H1.75C1.75 17.6609 6.33908 22.25 12 22.25V19.75ZM19.75 12C19.75 16.2802 16.2802 19.75 12 19.75V22.25C17.6609 22.25 22.25 17.6609 22.25 12H19.75ZM19.7461 11.7508C19.7487 11.8335 19.75 11.9166 19.75 12H22.25C22.25 11.8903 22.2483 11.781 22.2448 11.6721L19.7461 11.7508Z"
+          fill="currentColor" />
+      </svg></button>
+  </template>
+  <script>
+    // Add the site logo + title and the theme button to the shared topbar.
+    (function () {
+      var inner = document.querySelector('#nav .nav-inner');
+      var extras = document.getElementById('topbar-extras');
+      if (!inner || !extras) return;
+      var site = extras.content.querySelector('.nav-site');
+      var theme = extras.content.querySelector('.nav-theme');
+      theme.setAttribute('aria-pressed', String(document.documentElement.dataset.theme !== 'light'));
+      inner.insertBefore(site, inner.children[1]);
+      inner.insertBefore(theme, inner.querySelector('.nav-about'));
+    })();
+  </script>
+
+  <button class="sb-btn sb-btn--open" type="button" data-sidebar-toggle aria-controls="sidebar"
+    aria-label="Show all stories"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+      stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="3.5" y="4.5" width="17" height="15" rx="2.5" />
+      <path d="M9.5 4.5v15" />
+    </svg></button>
+  <div class="sb-backdrop" data-sidebar-close></div>
+  <aside class="sidebar" id="sidebar" aria-label="All stories">
+    <div class="sb-head">
+      <a class="sb-brand" href="../../"><span class="sb-brand-title">Cosmic Dusts</span><span
+          class="sb-brand-sub">selected short stories</span></a>
+      <button class="sb-btn" type="button" data-sidebar-toggle aria-controls="sidebar"
+        aria-label="Hide all stories"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+          stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3.5" y="4.5" width="17" height="15" rx="2.5" />
+          <path d="M9.5 4.5v15" />
+        </svg></button>
+    </div>
+    <nav class="sb-scroll" aria-label="Stories">
+      <section class="sb-group">
+        <h2 class="sb-group-label">November 2026</h2>
+        <ul class="sb-items">
+          <li><a class="sb-link is-current" href="../../s/decade-of-forever/" aria-current="page"><span
+                class="sb-link-title">Decade of Forever</span><time class="sb-link-date" datetime="2026-11-21">Nov
+                21</time></a></li>
+        </ul>
+      </section>
+      <section class="sb-group">
+        <h2 class="sb-group-label">October 2026</h2>
+        <ul class="sb-items">
+          <li><a class="sb-link" href="../../s/strangers/"><span class="sb-link-title">Strangers</span><time
+                class="sb-link-date" datetime="2026-10-21">Oct 21</time></a></li>
+        </ul>
+      </section>
+      <section class="sb-group">
+        <h2 class="sb-group-label">September 2026</h2>
+        <ul class="sb-items">
+          <li><a class="sb-link" href="../../s/to-whom-it-may-concern/"><span class="sb-link-title">To Whom It May
+                Concern</span><time class="sb-link-date" datetime="2026-09-16">Sep 16</time></a></li>
+        </ul>
+      </section>
+    </nav>
+  </aside>
+
+  <main class="reader">
+    <article class="story">
+      <header class="story-head">
+        <time class="story-date" datetime="2026-11-21">November 21, 2026</time>
+        <h1 class="story-title">Decade of Forever</h1>
+        <p class="story-meta">1,245 words · 6 min read</p>
+      </header>
+      <div class="story-body">
+        <p>When you first appeared, our store was as it had always been since I started working here. The glass doors
+          eternally propped open even on winter days, and most of the internals taken by eight tables that no one ever
+          used. After all, we are a kimbap store. The manager always sits at the farthest table from the door, because
+          right next to it is the door into the kitchen, covered by one of those dangling, split-in-half <em>noren</em>
+          curtains. To the left of the door is a simple cashier counter that really tries to be tidy, but anyone tall
+          enough would be able to see the mess on the desk behind it. No one will do that, though, because anyone who
+          shows up here has already shown up before, and before they order in Korean, they greet the manager, who looks
+          up from his phone and smiles a little through his glasses. His hair has not grayed, but it has started, and he
+          wears his glasses in a certain grandpa way. I dare say he’s in his fifties—just like me. My eyesight has
+          steadily declined over the years, and now I must have my old, black-rimmed glasses on to see where things are
+          in the kitchen.</p>
+        <p>In contrast, all the customers here are so young. Those who speak Korean all call me <em>imonim</em>,
+          “auntie”, and when they order, they give the order to me. Facing the door is a well-decorated wooden wall,
+          behind which is the kitchen. The upper part of the wall is the menu, where it says, as always, that a kimbap
+          is 10 <em>yuan</em> and one with tuna is 15. And in the middle of the wall, there is an opening. It’s at chest
+          level for an adult, so you have to bow slightly to talk to me. I get off to work while customers pay at the
+          counter, and I wrap the kimbaps in aluminum foil and reach over the opening to pull a cheap plastic bag from
+          the side of the wall facing out. I hand the bag to the customers; they thank me and leave.</p>
+        <hr class="scene-break">
+        <p>When you first appeared, you were in kindergarten. Confident in that little childish way, you strode into the
+          store and asked for a kimbap, your grandma watching you outside. As I made it for you, you were giddy, hardly
+          listening to what I’m saying; maybe you were too short to see me.</p>
+        <p>You were an ordinary child, one that lived in this neighborhood and liked eating kimbap, like me.</p>
+        <p>You were an ordinary child, except you also showed up next Saturday with your grandma at the same old spot by
+          the door. I only heard about this through the manager; I’d taken the day off. You were so recognizable, being
+          one of the youngest people who would come into the store alone.</p>
+        <p>Saturday morning, every now and then, you wobbled into the store and asked for a kimbap. You paid with your
+          watch. It had a rabbit that counted your steps; you were ecstatic about it.</p>
+        <p>You did this so often you became a regular. Your grandma no longer shows up, and instead, you ride a small
+          bicycle and park it outside. When you were maybe in elementary school, you finally started saying hi to both
+          the manager and me. I watched your bike grow and grow until you were only a head shorter than the opening in
+          the wall, and you said that you’d like to see how I make the kimbaps. So the manager allowed you into the
+          kitchen for once. You looked around in amazement, and paid half attention to what I was telling you.</p>
+        <p>At some point, it was reasonable to <em>expect</em> you to show up every Saturday, to the point where if you
+          missed one, you would explain to me that you went to the other end of the city with your parents. You do this
+          on the Sunday after, when you come in to “make up” for the kimbaps. I learned that you liked <em>danmuji</em>
+          but hated cucumber, so whenever the manager went out to smoke, I’d put an extra <em>danmuji</em> in your
+          kimbaps—you are ordering two now. You used to order a tuna kimbap along with the original one, you said it was
+          for dad. You don’t do that anymore.</p>
+        <p>Sometimes you complain to me about how hard school is. Sometimes you come in on a Thursday evening, saying
+          you have a school picnic tomorrow and need a kimbap for lunch. But out of these moments, you probably only
+          remember that one time you walked into the store looking completely distracted. When you went to pay, it
+          became clear that you were so absent-minded that you forgot your watch. The manager patted you on the back and
+          said without hesitation that the kimbap is for free. You looked like you almost could cry, but you thanked
+          him, dragged your feet out of the store, and biked away more slowly than usual.</p>
+        <p>When your bike grew larger again, a green one, you were almost tall enough to see what I’m doing without
+          having to come into the kitchen. You watch me attentively as I make kimbaps for you, and you pull the plastic
+          bag for me five seconds before I need it. That never changes, even on rainy days. At some point you didn’t
+          come in as often as before, but when you do, you beam at me as if buying kimbaps on Saturdays is the best
+          thing you could possibly be doing. It gives me a sense of relief to see you so cheerful, maybe it was the
+          melting of anticipation, maybe it was happiness from seeing you turn out fine after I’d known you for half of
+          your life.</p>
+        <p>It was an otherwise normal Saturday morning when you delivered the news. You were thirteen, but you are
+          moving abroad for high school, gone from this city in three months. I asked you how you felt about it, you
+          said you were nervous. You didn’t say you would miss us, didn’t say that you’ll have to find a new place for
+          breakfast on weekends. But that was never the expectation of this society, so I take your uneasy smile as your
+          silent goodbye for the next three unceremonious months. Seven times you came in, and seven times I felt the
+          bond between us stretch and tremble as I watched you leave.</p>
+        <p>When you left for good in December, it didn’t feel special. You said <em>farewell</em> instead of
+          <em>goodbye</em>; I wished you best of luck studying abroad. We didn’t talk like we were about to end a decade
+          of Saturdays, because let’s be honest, neither of us knew what to say. We waved goodbye, I stared after you as
+          you trudged slowly out the propped-open door, but before you went, you turned back, and you waved to me again.
+          In the kitchen facing the same old cutting board, I strove to carve this snapshot of you into my memory, along
+          with every version of you since that wobbly kindergartener. And I waved back.</p>
+        <p>I don’t think I’ve ever told you my name—if I did, it was years and years ago. In your words, I’m “grandma,”
+          an affectionate term for any old lady. I suppose that does make sense, because you somehow feel like a
+          grandson I’ve never had. Kinship need not be tied to names, so whoever you become, I wish you all the best.
+          Come visit sometime.</p>
+      </div>
+    </article>
+    <nav class="pager" aria-label="More stories">
+      <span class="pager-gap"></span>
+      <a class="pager-link pager-next" rel="next" href="../../s/strangers/"><span class="pager-dir">older →</span><span
+          class="pager-title">Strangers</span></a>
+    </nav>
+  </main>
+</body>
+
+</html>
