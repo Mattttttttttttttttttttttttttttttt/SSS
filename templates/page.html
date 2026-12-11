@@ -6,7 +6,7 @@
   <title>{{pageTitle}}</title>
   <meta name="description" content="{{description}}">
   <link rel="canonical" href="{{canonical}}">
-  <meta property="og:type" content="article">
+  <meta property="og:type" content="{{ogType}}">
   <meta property="og:site_name" content="{{siteName}}">
   <meta property="og:title" content="{{pageTitle}}">
   <meta property="og:description" content="{{description}}">
@@ -57,15 +57,8 @@
   {{sidebar}}
 
   <main class="reader">
-    <article class="story">
-      <header class="story-head">
-        <time class="story-date" datetime="{{iso}}">{{dateLong}}</time>
-        <h1 class="story-title">{{title}}</h1>
-        <p class="story-meta">{{meta}}</p>
-      </header>
-      <div class="story-body">
-{{body}}
-      </div>
+    <article class="story {{storyClass}}">
+{{content}}
     </article>
     {{pager}}
   </main>

@@ -295,6 +295,8 @@ button { font: inherit; color: inherit; }
 
 /* Header */
 .story-head { margin-bottom: 2.5rem; }
+.home-cover .story-head { margin-bottom: 2rem; }
+.home-cover .story-head::after { display: none; }
 .story-date {
   display: block;
   font-family: var(--font-mono);
@@ -328,6 +330,21 @@ button { font: inherit; color: inherit; }
 .story-body { font-size: 1.2rem; line-height: 1.75; color: var(--text-story); }
 .story-body > * + * { margin-top: 1.15em; }
 .story-body p { text-wrap: pretty; text-indent: 1.5em; }
+.home-photo-frame {
+  padding: clamp(8px, 2vw, 16px);
+  background: var(--surface);
+  border: 1px solid var(--border-2);
+  box-shadow: var(--shadow);
+}
+.home-photo-frame img { display: block; width: 100%; height: auto; }
+.story-body p.home-caption {
+  margin-top: 1.2em;
+  color: var(--text-muted);
+  font-size: 0.9em;
+  font-style: italic;
+  text-align: center;
+  text-indent: 0;
+}
 /* Print-style paragraphs: no gap between them, and no indent where a section starts. */
 .story-body p + p { margin-top: 0; }
 .story-body :is(hr, h2, h3, h4, blockquote, ul, ol) + p,
